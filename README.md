@@ -35,4 +35,4 @@
 ![Alt homework11](./Homework/kruskal__prim.gif)
 
 [bfs__dfs](./Homework/bfs__dfs.pde)
-![Alt homework11](./Homework/bfs, dfs.gif)
+![Alt homework11](./Homework/bfs__dfs.gif)
