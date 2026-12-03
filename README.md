@@ -34,5 +34,5 @@
 [kruskal__prim](./Homework/kruskal__prim.pde)
 ![Alt homework11](./Homework/kruskal__prim.gif)
 
-[BFS__DFS](./Homework/bfs__dfs.pde)
+[bfs__dfs](./Homework/bfs__dfs.pde)
 ![Alt homework11](./Homework/bfs, dfs.gif)
